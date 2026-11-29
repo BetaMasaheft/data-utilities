@@ -16,7 +16,7 @@ echo "----- Create the folders for output data"
 mkdir -p $output_rdf_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 
-cat /github/workspace/modules/deploy-rdf-xar/mapping/authority-files.ttl
+cat /github/workspace/modules/generate-xar-package/mapping/authority-files.ttl
 
 exit 0;
 

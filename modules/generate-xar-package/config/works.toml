@@ -1,4 +1,4 @@
-#mapping_file_path = "/github/workspace/modules/deploy-rdf-xar/mapping/works.ttl"
+#mapping_file_path = "/github/workspace/modules/generate-xar-package/mapping/works.ttl"
 mapping_file_path = "/home/claudius/workspace/repositories/git/gitlab.com/claudius.teodorescu/philology/betamasaheft/bm-data-service/modules/deploy-rdf-xar/mapping/works.ttl"
 #output_file_path = "/github/workspace/public/turtle/works/"
 output_file_path = "/home/claudius/workspace/repositories/git/gitlab.com/claudius.teodorescu/philology/betamasaheft/bm-data-service/public/turtle/works/"

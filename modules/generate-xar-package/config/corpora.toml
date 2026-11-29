@@ -1,4 +1,4 @@
-mapping_file_path = "/github/workspace/modules/deploy-rdf-xar/mapping/corpora.ttl"
+mapping_file_path = "/github/workspace/modules/generate-xar-package/mapping/corpora.ttl"
 output_file_path = "/github/workspace/public/turtle/corpora/"
 
 [sources]

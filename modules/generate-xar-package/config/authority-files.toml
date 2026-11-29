@@ -1,4 +1,4 @@
-mapping_file_path = "/github/workspace/modules/deploy-rdf-xar/mapping/authority-files.ttl"
+mapping_file_path = "/github/workspace/modules/generate-xar-package/mapping/authority-files.ttl"
 output_file_path = "/github/workspace/public/turtle/authority-files/"
 
 [sources]

@@ -1,4 +1,4 @@
-mapping_file_path = "/github/workspace/modules/deploy-rdf-xar/mapping/narratives.ttl"
+mapping_file_path = "/github/workspace/modules/generate-xar-package/mapping/narratives.ttl"
 output_file_path = "/github/workspace/public/turtle/narratives/"
 
 [sources]
