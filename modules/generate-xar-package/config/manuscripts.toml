@@ -1,5 +1,5 @@
-mapping_file_path = "/builds/claudius-teodorescu/bm-data-service/modules/deploy-rdf-xar/mapping/manuscripts.ttl"
-output_file_path = "/builds/claudius-teodorescu/bm-data-service/public/turtle/manuscripts/"
+mapping_file_path = "/github/workspace/modules/deploy-rdf-xar/mapping/manuscripts.ttl"
+output_file_path = "/github/workspace/public/turtle/manuscripts/"
 
 [sources]
-"input.xml" = "/builds/claudius-teodorescu/bm-data-service/public/expanded-main/manuscripts/**/*.xml"
+"input.xml" = "/github/workspace/public/expanded-main/manuscripts/**/*.xml"
