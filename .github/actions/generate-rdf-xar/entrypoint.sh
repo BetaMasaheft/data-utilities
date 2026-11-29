@@ -12,16 +12,19 @@ output_turtle_dir=$public_dir/turtle
 
 xar_package_name=bm-rdf.xar
 
+echo "----- Create the folders for output data"
 mkdir -p $output_rdf_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
+
+ls -l $config_dir
+
+exit 0;
 
 echo "----- Download the archive with expanded data"
 curl -L https://github.com/BetaMasaheft/expanded/archive/refs/heads/main.zip -o $public_dir/main.zip
 
 echo "----- Unarchive the expanded data"
 cd $public_dir && unzip -q main.zip && cd ..
-
-ls -l $current_dir
 
 echo "----- Process the files in 'authority-files' folder"
 /data-utilities conceptual-mapper $config_dir/authority-files.toml
