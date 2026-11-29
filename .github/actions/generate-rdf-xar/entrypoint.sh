@@ -18,8 +18,6 @@ mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives
 
 cat /github/workspace/modules/generate-xar-package/mapping/authority-files.ttl
 
-exit 0;
-
 echo "----- Download the archive with expanded data"
 curl -L https://github.com/BetaMasaheft/expanded/archive/refs/heads/main.zip -o $public_dir/main.zip
 
