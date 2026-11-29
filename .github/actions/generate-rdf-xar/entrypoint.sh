@@ -16,7 +16,7 @@ echo "----- Create the folders for output data"
 mkdir -p $output_rdf_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 
-ls -l $config_dir
+echo $current_dir
 
 exit 0;
 
