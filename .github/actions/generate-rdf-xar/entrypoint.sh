@@ -16,7 +16,7 @@ echo "----- Create the folders for output data"
 mkdir -p $output_rdf_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
 
-echo $current_dir
+cat $config_dir/authority-files.toml
 
 echo "----- Download the archive with expanded data"
 curl -L https://github.com/BetaMasaheft/expanded/archive/refs/heads/main.zip -o $public_dir/main.zip
