@@ -1,6 +1,6 @@
 #!/bin/sh -l
 
-zip --help
+/data-utilities
 
 
 
