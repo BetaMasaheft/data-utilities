@@ -40,8 +40,6 @@ cd $public_dir && unzip -q main.zip && cd ..
 echo "----- Process the files in 'authority-files' folder"
 /data-utilities conceptual-mapper $config_dir/authority-files.toml
 
-exit 0;
-
 /data-utilities rdf-turtle-to-rdf-xml $output_turtle_dir/authority-files/ $output_rdf_dir/authority-files/
 
 echo "----- Process the files in 'institutions' folder"
