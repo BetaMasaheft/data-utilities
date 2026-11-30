@@ -33,6 +33,6 @@ jobs:
         with:
           token: ${{ secrets.DEPLOY_PAT }}
           tag: "latest"
-          files: ./public/bm-rdf.xar
+          files: /github/workspace/public/bm-rdf.xar
           gzip: false
           allow_override: true
