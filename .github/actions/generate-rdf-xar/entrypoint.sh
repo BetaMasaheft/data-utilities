@@ -31,10 +31,6 @@ mkdir -p $output_turtle_dir/places
 mkdir -p $output_turtle_dir/studies
 mkdir -p $output_turtle_dir/works
 
-ls -l $output_turtle_dir
-
-exit 0;
-
 echo "----- Download the archive with expanded data"
 curl -L https://github.com/BetaMasaheft/expanded/archive/refs/heads/main.zip -o $public_dir/main.zip
 
