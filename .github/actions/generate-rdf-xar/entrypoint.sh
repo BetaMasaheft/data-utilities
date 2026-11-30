@@ -13,8 +13,23 @@ output_turtle_dir=$public_dir/turtle
 xar_package_name=bm-rdf.xar
 
 echo "----- Create the folders for output data"
-mkdir -p $output_rdf_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
-mkdir -p $output_turtle_dir/{authority-files,institutions,manuscripts,narratives,persons,places,studies,works}
+mkdir -p $output_rdf_dir/authority-files
+mkdir -p $output_rdf_dir/institutions
+mkdir -p $output_rdf_dir/manuscripts
+mkdir -p $output_rdf_dir/narratives
+mkdir -p $output_rdf_dir/persons
+mkdir -p $output_rdf_dir/places
+mkdir -p $output_rdf_dir/studies
+mkdir -p $output_rdf_dir/works
+
+mkdir -p $output_turtle_dir/authority-files
+mkdir -p $output_turtle_dir/institutions
+mkdir -p $output_turtle_dir/manuscripts
+mkdir -p $output_turtle_dir/narratives
+mkdir -p $output_turtle_dir/persons
+mkdir -p $output_turtle_dir/places
+mkdir -p $output_turtle_dir/studies
+mkdir -p $output_turtle_dir/works
 
 ls -l $output_turtle_dir
 
